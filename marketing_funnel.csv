@@ -1,0 +1,11 @@
+Date,Channel,Campaign,Visitors,Leads,Customers,Ad_Spend
+2025-01-01,Facebook,NewYearSale,1200,240,48,5000
+2025-01-01,Google Ads,NewYearSale,1500,300,75,7000
+2025-01-01,Instagram,NewYearSale,900,180,27,4000
+2025-01-02,Facebook,WinterOffer,1000,200,40,4500
+2025-01-02,Google Ads,WinterOffer,1400,280,70,6500
+2025-01-02,Email,WinterOffer,800,240,96,2000
+2025-01-03,Facebook,DiscountFest,1300,260,65,5200
+2025-01-03,Google Ads,DiscountFest,1700,340,102,7200
+2025-01-03,Instagram,DiscountFest,950,190,38,4200
+2025-01-04,Email,DiscountFest,850,255,102,2100
